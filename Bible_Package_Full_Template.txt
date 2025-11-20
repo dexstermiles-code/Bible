@@ -1,0 +1,74 @@
+====================================================
+POPULAR BIBLE PACKAGE TEMPLATE
+----------------------------------------------------
+Includes:
+1. King James Version (KJV) – Public Domain
+2. Missing Years / Childhood – Apocryphal Gospels
+   - Infancy Gospel of Thomas
+   - Gospel of Pseudo-Matthew / Protevangelium of James
+3. Orthodox / Ethiopian Canon Additions
+   - 1 Enoch (R.H. Charles, 1917)
+   - Book of Jubilees (public domain translation)
+   - Meqabyan I–III (public domain excerpts)
+4. Resume Canonical Gospels / KJV
+====================================================
+
+----------------------------------------------------
+SECTION 1 — KING JAMES VERSION (KJV)
+----------------------------------------------------
+<<PASTE_FULL_KJV_TEXT_HERE>>
+# Note: Download full KJV from Project Gutenberg or another public-domain source
+
+----------------------------------------------------
+SECTION 2 — MISSING YEARS / CHILDHOOD
+----------------------------------------------------
+# Inserted after Luke 2
+
+-- Infancy Gospel of Thomas (Public-Domain Translation) --
+<<PASTE_FULL_INFANCY_GOSPEL_OF_THOMAS_HERE>>
+# Public-domain translations available at earlychristianwritings.com or Wikisource
+
+-- Gospel of Pseudo-Matthew / Protevangelium of James --
+<<PASTE_FULL_PSEUDOMATTHEW_HERE>>
+# Public-domain translations available at Wikisource / CCEL
+
+----------------------------------------------------
+SECTION 3 — ORTHODOX / ETHIOPIAN ADDITIONS
+----------------------------------------------------
+
+-- 1 Enoch (R.H. Charles, 1917) --
+<<PASTE_FULL_BOOK_OF_ENOCH_HERE>>
+# Public domain: Sacred-Texts.com, Archive.org
+
+-- Book of Jubilees (Public-Domain Translation) --
+<<PASTE_FULL_JUBILEES_HERE>>
+# Public domain: Archive.org, Sacred-Texts.com
+
+-- Meqabyan (1–3) --
+<<PASTE_MEQABYAN_TEXTS_HERE>>
+# Public-domain excerpts or translations
+
+-- Additional Ethiopian Canon Books (optional) --
+<<PASTE_OTHER_ETHIOPIAN_BOOKS_HERE>>
+# Optional: place other public-domain Ethiopian texts here
+
+----------------------------------------------------
+SECTION 4 — RESUME CANONICAL GOSPELS / KJV
+----------------------------------------------------
+<<RESUME_KJV_AFTER_INSERTION>>
+# Continue KJV text from where Luke 2 ends
+
+----------------------------------------------------
+SECTION 5 — APPENDIX / METADATA (OPTIONAL)
+----------------------------------------------------
+# Add book order, abbreviations, reading plan info, or commentary here
+# Example JSON structure for app parsing:
+
+# Example:
+# {
+#   "books": [
+#       {"code": "GEN", "name": "Genesis", "testament": "OT"},
+#       {"code": "EXO", "name": "Exodus", "testament": "OT"},
+#       ...
+#   ]
+# }
